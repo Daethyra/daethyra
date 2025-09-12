@@ -19,7 +19,7 @@
 
 
 ## A bit about me...
-- 🔭 I’m interested cybersecurity
+- 🔭 I love cybersecurity
 - 🐍 I like Python
 - 🤔 No ethical consumption under capitalism
 - 🎮 I 100%'d Cyberpunk 2077 & Helldivers 2.
