@@ -49,4 +49,4 @@
 
 ---
 
-[![Daethyra's GitHub stats](https://github-readme-stats.vercel.app/api?username=daethyra&show_icons=true&theme=transparent)](https://github.com/anuraghazra/github-readme-stats) [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Daethyra&layout=compact&theme=transparent&size_weight=0.5&count_weight=0.5&hide=jupyter%20notebook)](https://github.com/anuraghazra/github-readme-stats)
+[![Daethyra's GitHub stats](https://github-readme-stats-extended.vercel.app/api?username=daethyra&show_icons=true&theme=transparent)](https://github.com/anuraghazra/github-readme-stats) [![Top Langs](https://github-readme-stats-extended.vercel.app/api/top-langs/?username=Daethyra&layout=compact&theme=transparent&size_weight=0.5&count_weight=0.5&hide=jupyter%20notebook)](https://github.com/anuraghazra/github-readme-stats)
